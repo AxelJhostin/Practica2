@@ -41,3 +41,22 @@ Sigue estos pasos para ejecutar el proyecto en tu máquina local:
 ```bash
 git clone <URL_DE_TU_REPOSITORIO>
 cd Practica2_Mongo
+
+python -m venv venv
+.\venv\Scripts\activate
+
+pip install -r requirements.txt
+
+MONGO_URI=mongodb+srv://<usuario>:<password>@<cluster>.mongodb.net/bduniversidad?retryWrites=true&w=majority
+
+
+python mongodb_conexion.py
+
+==============================
+   SISTEMA DE GESTIÓN ESCOLAR
+==============================
+1. ➕ Insertar estudiante
+2. 📋 Listar todos los estudiantes
+3. 🔍 Buscar por carrera
+4. 🚪 Salir
+
